@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Provider Toggle",
+    "description": "Adds an inline switch to every provider row on the Models settings page; hidden providers drop out of the model picker.",
+    "detail": "README.md"
+  }
+}

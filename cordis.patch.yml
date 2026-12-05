@@ -1,0 +1,5 @@
+# dsh-provider-toggle bundle patch: mounts the plugin row into the web composition.
+# Loaded automatically when the package sits in the profile's dsh.profile.bundles.
+- insert:
+    - id: provider-toggle
+      name: dsh-provider-toggle
