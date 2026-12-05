@@ -1,5 +1,7 @@
 # dsh-provider-toggle
 
+**English** · [简体中文](README.zh.md)
+
 Adds a green/red enable switch to **every provider row** on the DSH
 **Settings → Models** page, and hides disabled providers from the model
 picker so the list stays short and quick to scan.
