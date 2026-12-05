@@ -11,10 +11,10 @@ picker so the list stays short and quick to scan.
   The model the current session is *already using* is never hidden, so
   switching away is always possible.
 
-![The Models settings page with an inline switch on every provider row: DeepSeek 账号 and WorkBuddy on, OpenCode Zen off and dimmed, and the model picker on the right missing the hidden provider's group](assets/screenshot-models.png)
+![The Models settings page with an inline switch on every provider row — three switched on, one switched off and dimmed — and the model picker on the right missing the hidden provider's group](assets/screenshot-models.png)
 
 Left: **Settings → Models**, one switch per provider row. Right: the model
-picker after OpenCode Zen was switched off — its whole group is gone.
+picker after one provider was switched off — its whole group is gone.
 
 Each provider row carries one inline switch, pinned immediately to the
 left of that row's 编辑 / 删除 buttons, so the toggle sits where the row's
